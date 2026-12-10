@@ -1,0 +1,37 @@
+mode = "dark"
+
+# Pequod: hand-tinted engravings of a whaling sea. Resampled from the walls themselves:
+# plum-black ink ground, bone paper text, the walls' own whale-oil amber as the one lead light,
+# dusk rose for alarms, and the dusty mauve and lavender of the storm shadows for calm structure.
+# Started from Lumaire (electric-lantern for the walls, orbital-lantern from the fluke) and tuned by hand.
+
+accent               = "#ebc38a"
+selection            = "#4a3528"
+muted                = "#8a7470"
+background           = "#17121a"
+dark_background      = "#120e14"
+darker_background    = "#0d0a0f"
+lighter_background   = "#261e27"
+foreground           = "#e2d2c4"
+dark_foreground      = "#6d5c60"
+light_foreground     = "#cdbcae"
+bright_foreground    = "#f1e4d6"
+selection_foreground = "#f1e4d6"
+selection_background = "#4a3528"
+red                  = "#d0607a"
+orange               = "#d98c58"
+yellow               = "#ebc38a"
+green                = "#c4b688"
+cyan                 = "#b49aa8"
+blue                 = "#a88caf"
+magenta              = "#c27b9c"
+brown                = "#7a5a48"
+bright_red           = "#e47f95"
+bright_yellow        = "#f6dcae"
+bright_green         = "#ddd1a6"
+bright_cyan          = "#cdb6c2"
+bright_blue          = "#c6aecb"
+bright_magenta       = "#dc9cb8"
+
+hyprland_active_border = "rgb(ebc38a) rgb(d0607a) 45deg"
+hyprland_inactive_border = "rgba(261e2788)"

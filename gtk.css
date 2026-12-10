@@ -1,0 +1,102 @@
+/* Pequod: violet-black ink, bone paper, storm mauve rules and lamp amber focus. */
+@define-color background     #17121a;
+@define-color surface        #261e27;
+@define-color sunken         #120e14;
+@define-color void           #0d0a0f;
+@define-color foreground     #e2d2c4;
+@define-color foreground_hi  #f1e4d6;
+@define-color muted          #8a7470;
+@define-color selection      #4a3528;
+@define-color accent         #ebc38a;
+@define-color red            #d0607a;
+@define-color orange         #d98c58;
+@define-color green          #c4b688;
+@define-color yellow         #ebc38a;
+@define-color cyan           #b49aa8;
+@define-color blue           #a88caf;
+@define-color magenta        #c27b9c;
+@define-color bright_red     #e47f95;
+@define-color bright_green   #ddd1a6;
+@define-color bright_yellow  #f6dcae;
+@define-color bright_blue    #c6aecb;
+@define-color bright_magenta #dc9cb8;
+@define-color bright_cyan    #cdb6c2;
+
+@define-color accent_bg_color @accent;
+@define-color accent_fg_color @void;
+@define-color accent_color @accent;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @sunken;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @sunken;
+@define-color sidebar_fg_color @foreground;
+@define-color sidebar_backdrop_color @sunken;
+@define-color sidebar_shade_color alpha(@void, 0.25);
+@define-color headerbar_bg_color @background;
+@define-color headerbar_fg_color @foreground;
+@define-color headerbar_backdrop_color @sunken;
+@define-color headerbar_shade_color alpha(@void, 0.25);
+@define-color card_bg_color @surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @background;
+@define-color dialog_fg_color @foreground;
+
+@define-color destructive_bg_color @red;
+@define-color destructive_fg_color @void;
+@define-color success_bg_color @green;
+@define-color success_fg_color @void;
+@define-color warning_bg_color @yellow;
+@define-color warning_fg_color @void;
+@define-color error_bg_color @red;
+@define-color error_fg_color @void;
+
+@define-color borders alpha(@cyan, 0.24);
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @sunken;
+@define-color theme_selected_bg_color @selection;
+@define-color theme_selected_fg_color @foreground_hi;
+@define-color insensitive_bg_color @background;
+@define-color insensitive_fg_color @muted;
+@define-color insensitive_base_color @sunken;
+@define-color theme_unfocused_fg_color @foreground;
+@define-color theme_unfocused_text_color @foreground;
+@define-color theme_unfocused_bg_color @background;
+@define-color theme_unfocused_base_color @sunken;
+@define-color theme_unfocused_selected_bg_color @selection;
+@define-color theme_unfocused_selected_fg_color @foreground_hi;
+@define-color unfocused_insensitive_color @muted;
+@define-color unfocused_borders alpha(@muted, 0.28);
+@define-color warning_color @yellow;
+@define-color error_color @bright_red;
+@define-color success_color @bright_green;
+@define-color destructive_color @bright_red;
+@define-color content_view_bg @sunken;
+@define-color text_view_bg @sunken;
+
+*:focus-visible { outline: 1px solid @accent; outline-offset: -1px; }
+
+messagedialog { background-color: @dialog_bg_color; }
+messagedialog label { color: @dialog_fg_color; font-size: 14pt; font-weight: bold; }
+messagedialog .secondary-text { font-size: 10pt; font-style: italic; }
+messagedialog button { background-color: @surface; color: @foreground; border: 1px solid alpha(@cyan, 0.4); padding: 10px; }
+messagedialog button:hover { background-color: @selection; border-color: @accent; }
+
+banner revealer widget { background: @surface; padding: 5px; color: @foreground; }
+alertdialog.background { background-color: @dialog_bg_color; color: @dialog_fg_color; }
+alertdialog .titlebar { background-color: @headerbar_bg_color; color: @headerbar_fg_color; }
+alertdialog box { background-color: @dialog_bg_color; }
+alertdialog label { color: @dialog_fg_color; }
+
+filechooser .dialog-action-box { border-top: 1px solid alpha(@cyan, 0.3); }
+filechooser .dialog-action-box:backdrop { border-top-color: @sunken; }
+filechooser #pathbarbox { border-bottom: 1px solid alpha(@cyan, 0.3); }
+filechooserbutton:drop(active) { box-shadow: none; border-color: transparent; }
+
+toast { background-color: @surface; color: @foreground; border: 1px solid alpha(@cyan, 0.4); }
+toast button.circular.flat.image-button:hover { color: @void; background-color: @accent; }

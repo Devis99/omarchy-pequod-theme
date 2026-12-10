@@ -1,0 +1,63 @@
+/**
+ * @name Pequod
+ * @description Pequod ink surfaces, bone paper text and lamp amber focus for Midnight.
+ * @author Devis99
+ * @version 1.0.0
+ * @source https://github.com/refact0r/midnight-discord
+ */
+
+@import url("https://refact0r.github.io/midnight-discord/build/midnight.css");
+
+body {
+    --font: "JetBrainsMono Nerd Font";
+    --code-font: "JetBrainsMono Nerd Font";
+}
+
+:root {
+    --colors: on;
+    --text-0: #0d0a0f;
+    --text-1: #f1e4d6;
+    --text-2: #cdbcae;
+    --text-3: #e2d2c4;
+    --text-4: #6d5c60;
+    --text-5: #8a7470;
+    --bg-1: color-mix(in srgb, #17121a, #e2d2c4 18%);
+    --bg-2: color-mix(in srgb, #17121a, #e2d2c4 10%);
+    --bg-3: #120e14;
+    --bg-4: #17121a;
+    --hover: color-mix(in srgb, #e2d2c4 8%, transparent);
+    --active: color-mix(in srgb, #e2d2c4 14%, transparent);
+    --active-2: color-mix(in srgb, #e2d2c4 20%, transparent);
+    --message-hover: color-mix(in srgb, #e2d2c4 4%, transparent);
+    --accent-new: #ebc38a;
+    --accent-1: #b49aa8;
+    --accent-2: #ebc38a;
+    --accent-3: #ebc38a;
+    --accent-4: color-mix(in srgb, #ebc38a, #0d0a0f 12%);
+    --accent-5: color-mix(in srgb, #ebc38a, #0d0a0f 24%);
+    --red-1: #e47f95;
+    --red-2: #d0607a;
+    --red-3: #d0607a;
+    --red-4: color-mix(in srgb, #d0607a, #0d0a0f 12%);
+    --red-5: color-mix(in srgb, #d0607a, #0d0a0f 24%);
+    --green-1: #ddd1a6;
+    --green-2: #c4b688;
+    --green-3: #c4b688;
+    --green-4: color-mix(in srgb, #c4b688, #0d0a0f 12%);
+    --green-5: color-mix(in srgb, #c4b688, #0d0a0f 24%);
+    --blue-1: #c6aecb;
+    --blue-2: #a88caf;
+    --blue-3: #a88caf;
+    --blue-4: color-mix(in srgb, #a88caf, #0d0a0f 14%);
+    --blue-5: color-mix(in srgb, #a88caf, #0d0a0f 26%);
+    --yellow-1: #f6dcae;
+    --yellow-2: #ebc38a;
+    --yellow-3: #ebc38a;
+    --yellow-4: color-mix(in srgb, #ebc38a, #0d0a0f 12%);
+    --yellow-5: color-mix(in srgb, #ebc38a, #0d0a0f 24%);
+    --purple-1: #dc9cb8;
+    --purple-2: #c27b9c;
+    --purple-3: #c27b9c;
+    --purple-4: color-mix(in srgb, #c27b9c, #0d0a0f 12%);
+    --purple-5: color-mix(in srgb, #c27b9c, #0d0a0f 24%);
+}

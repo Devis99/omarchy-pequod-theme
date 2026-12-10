@@ -1,0 +1,64 @@
+/* Pequod: ink browser chrome, storm mauve rules, lamp amber focus. */
+:root {
+    --thpm-bg: #17121a;
+    --thpm-surface: #261e27;
+    --thpm-sunken: #120e14;
+    --thpm-selection: #4a3528;
+    --thpm-fg: #e2d2c4;
+    --thpm-bright: #f1e4d6;
+    --thpm-muted: #8a7470;
+    --thpm-accent: #ebc38a;
+    --thpm-sea: #b49aa8;
+
+    --zen-colors-primary: var(--thpm-bg) !important;
+    --zen-colors-secondary: var(--thpm-surface) !important;
+    --zen-colors-tertiary: var(--thpm-sunken) !important;
+    --zen-colors-border: var(--thpm-sea) !important;
+    --zen-main-browser-background: var(--thpm-bg) !important;
+    --lwt-accent-color: var(--thpm-bg) !important;
+    --lwt-text-color: var(--thpm-fg) !important;
+    --lwt-sidebar-background-color: var(--thpm-bg) !important;
+    --lwt-sidebar-text-color: var(--thpm-fg) !important;
+    --toolbar-bgcolor: var(--thpm-bg) !important;
+    --toolbar-color: var(--thpm-fg) !important;
+    --toolbar-field-background-color: var(--thpm-surface) !important;
+    --toolbar-field-color: var(--thpm-bright) !important;
+    --arrowpanel-background: var(--thpm-surface) !important;
+    --arrowpanel-color: var(--thpm-fg) !important;
+    --in-content-page-background: var(--thpm-bg) !important;
+    --focus-outline-color: var(--thpm-accent) !important;
+}
+
+#main-window,
+#navigator-toolbox,
+#titlebar,
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar,
+#zen-sidebar-top-buttons,
+#zen-sidebar-foot-buttons,
+#zen-appcontent-wrapper {
+    background-color: var(--thpm-bg) !important;
+    color: var(--thpm-fg) !important;
+    border-color: var(--thpm-sea) !important;
+}
+
+#urlbar-background,
+#searchbar {
+    background-color: var(--thpm-surface) !important;
+    color: var(--thpm-bright) !important;
+    border: 1px solid var(--thpm-sea) !important;
+}
+
+#urlbar[focused="true"] #urlbar-background,
+#searchbar:focus-within {
+    border-color: var(--thpm-accent) !important;
+}
+
+#zen-sidebar-top-buttons toolbarbutton,
+#zen-sidebar-foot-buttons toolbarbutton,
+#nav-bar toolbarbutton,
+#TabsToolbar toolbarbutton {
+    color: var(--thpm-fg) !important;
+    fill: var(--thpm-sea) !important;
+}
