@@ -20,7 +20,7 @@ body {
     --text-2: #cdbcae;
     --text-3: #e2d2c4;
     --text-4: #6d5c60;
-    --text-5: #8a7470;
+    --text-5: #99837f;
     --bg-1: color-mix(in srgb, #17121a, #e2d2c4 18%);
     --bg-2: color-mix(in srgb, #17121a, #e2d2c4 10%);
     --bg-3: #120e14;
@@ -30,7 +30,7 @@ body {
     --active-2: color-mix(in srgb, #e2d2c4 20%, transparent);
     --message-hover: color-mix(in srgb, #e2d2c4 4%, transparent);
     --accent-new: #ebc38a;
-    --accent-1: #b49aa8;
+    --accent-1: #91a9b5;
     --accent-2: #ebc38a;
     --accent-3: #ebc38a;
     --accent-4: color-mix(in srgb, #ebc38a, #0d0a0f 12%);

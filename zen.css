@@ -1,4 +1,4 @@
-/* Pequod: ink browser chrome, storm mauve rules, lamp amber focus. */
+/* Pequod: ink browser chrome, storm blue rules, lamp amber focus. */
 :root {
     --thpm-bg: #17121a;
     --thpm-surface: #261e27;
@@ -6,9 +6,9 @@
     --thpm-selection: #4a3528;
     --thpm-fg: #e2d2c4;
     --thpm-bright: #f1e4d6;
-    --thpm-muted: #8a7470;
+    --thpm-muted: #99837f;
     --thpm-accent: #ebc38a;
-    --thpm-sea: #b49aa8;
+    --thpm-sea: #91a9b5;
 
     --zen-colors-primary: var(--thpm-bg) !important;
     --zen-colors-secondary: var(--thpm-surface) !important;

@@ -1,4 +1,4 @@
-# Pequod: ink surfaces, bone paper text, storm mauve rules, lamp amber focus.
+# Pequod: ink surfaces, bone paper text, storm blue rules, lamp amber focus.
 
 [bar]
 background       = "#17121a"
@@ -16,13 +16,13 @@ active-border-foreground = "rgb(ebc38a)"
 [controls]
 normal-color        = "#e2d2c4"
 normal-fill-alpha   = 0.04
-normal-border       = "#8a7470"
+normal-border       = "#99837f"
 normal-border-width = 1
 normal-border-alpha = 0.42
 
 hover-cursor-color        = "#f1e4d6"
 hover-cursor-fill-alpha   = 0.08
-hover-cursor-border       = "#b49aa8"
+hover-cursor-border       = "#91a9b5"
 hover-cursor-border-width = 1
 hover-cursor-border-alpha = 0.78
 
@@ -34,13 +34,13 @@ focus-border-alpha = 1.0
 
 selected-color        = "#f1e4d6"
 selected-fill-alpha   = 0.16
-selected-border       = "#b49aa8"
+selected-border       = "#91a9b5"
 selected-border-width = 1
 selected-border-alpha = 0.9
 
 pressed-color        = "#ebc38a"
 pressed-fill-alpha   = 0.18
-selection-color      = "#b49aa8"
+selection-color      = "#91a9b5"
 selection-fill-alpha = 0.24
 
 [spacing]
@@ -54,7 +54,7 @@ base-size = 12
 background       = "#261e27"
 background-alpha = 1.0
 text             = "#e2d2c4"
-border           = "#b49aa8"
+border           = "#91a9b5"
 border-alpha     = 0.72
 border-width     = 1
 
@@ -62,7 +62,7 @@ border-width     = 1
 background       = "#120e14"
 background-alpha = 0.97
 text             = "#e2d2c4"
-border           = "#8a7470"
+border           = "#99837f"
 border-alpha     = 0.78
 border-width     = 1
 
@@ -70,7 +70,7 @@ border-width     = 1
 background       = "#261e27"
 background-alpha = 1.0
 text             = "#e2d2c4"
-border           = "#b49aa8"
+border           = "#91a9b5"
 border-alpha     = 0.72
 border-width     = 1
 countdown        = "#ebc38a"
@@ -79,7 +79,7 @@ countdown        = "#ebc38a"
 background                = "#261e27"
 background-alpha          = 0.98
 text                      = "#e2d2c4"
-border                    = "#b49aa8"
+border                    = "#91a9b5"
 border-alpha              = 0.72
 border-width              = 1
 scrim                     = "#0d0a0f"
@@ -95,7 +95,7 @@ selected-border-width     = "0 0 0 2"
 background                = "#261e27"
 background-alpha          = 1.0
 text                      = "#e2d2c4"
-border                    = "#b49aa8"
+border                    = "#91a9b5"
 border-alpha              = 0.72
 border-width              = 1
 scrim                     = "#0d0a0f"
@@ -112,7 +112,7 @@ background       = "#261e27"
 background-alpha = 1.0
 text             = "#e2d2c4"
 text-error       = "#d0607a"
-border           = "#b49aa8"
+border           = "#91a9b5"
 border-error     = "#d0607a"
 border-alpha     = 0.72
 border-width     = 1
@@ -124,9 +124,9 @@ accent           = "#ebc38a"
 background       = "#261e27"
 background-alpha = 0.88
 text             = "#e2d2c4"
-placeholder      = "#8a7470"
+placeholder      = "#99837f"
 text-error       = "#d0607a"
-border           = "#b49aa8"
+border           = "#91a9b5"
 border-active    = "#ebc38a"
 border-error     = "#d0607a"
 border-alpha     = 0.82
@@ -140,5 +140,5 @@ scrim-alpha             = 0.58
 text                    = "#e2d2c4"
 selected-border         = "#ebc38a"
 selected-border-alpha   = 0.92
-unselected-border       = "#8a7470"
+unselected-border       = "#99837f"
 unselected-border-alpha = 0.48

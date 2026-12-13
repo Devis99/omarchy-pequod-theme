@@ -16,14 +16,14 @@ The interface palette is sampled from the finished walls and tuned by hand, so e
 | Shadow | #120e14, #0d0a0f | Deep ink recesses |
 | Raised surface | #261e27 | A second layer of ink |
 | Text | #e2d2c4, #cdbcae, #f1e4d6 | Bone paper and its highlights |
-| Muted text | #8a7470, #6d5c60 | Faded ink; secondary and dim roles |
+| Muted text | #99837f, #6d5c60 | Faded ink; secondary and dim roles |
 | Focus and active | #ebc38a | The walls' own whale-oil amber |
 | Selection | #4a3528 | Amber light caught in dark ink |
 | Alarm | #d0607a, #e47f95 | Dusk rose |
 | Orange | #d98c58 | Reflected lamp glow |
 | Yellow | #ebc38a, #f6dcae | Lamp light and its pale reflection |
 | Green | #c4b688, #ddd1a6 | Dry parchment gold; calm and success |
-| Cyan | #b49aa8, #cdb6c2 | Storm mauve; rules and information |
+| Cyan | #91a9b5, #cdb6c2 | Storm blue; rules and information |
 | Blue | #a88caf, #c6aecb | Dusk lavender; structure |
 | Magenta | #c27b9c, #dc9cb8 | Rose ink tint |
 | Brown | #7a5a48 | Lamp-oil shadow |
@@ -32,11 +32,11 @@ The ANSI slots retain the final palette's distinct hues. The Base24 lightest neu
 
 ## Surface intent
 
-Use flat ink backgrounds and raised ink menus, with bone paper as the reading surface's text. Amber identifies focus and active controls; it should remain a small lead light rather than a panel fill. Storm mauve marks calm states, browser rules and shell borders. btop box lines use the quiet raised-ink violet; its normal graphs rise from storm mauve toward amber, while temperature and used-memory extremes reach rose.
+Use flat ink backgrounds and raised ink menus, with bone paper as the reading surface's text. Amber identifies focus and active controls; it should remain a small lead light rather than a panel fill. Storm blue marks calm states, browser rules and shell borders. btop box lines use the quiet raised-ink violet; its normal graphs rise from storm blue toward amber, while temperature and used-memory extremes reach rose.
 
 Translucent borders and overlays in GTK, Discord, Zed and the shell are blends of palette colours, not new colours. The shell's focused border is solid lamp amber.
 
-cliamp keeps storm mauve playback and rose error/peak compatibility slots. cava rises through storm mauve into lamp reflections. Small muted or disabled text is intentionally dimmer than primary text.
+cliamp keeps storm blue playback and rose error/peak compatibility slots. cava rises through storm blue into lamp reflections. Small muted or disabled text is intentionally dimmer than primary text.
 
 ## Wallpaper direction
 
@@ -47,7 +47,7 @@ The source record in [backgrounds/SOURCES.md](backgrounds/SOURCES.md) credits Me
 ## Guardrails
 
 - Keep lamp amber as the lead light; avoid broad amber surfaces.
-- Keep rose alarms small and distinct from calm storm mauve states.
+- Keep rose alarms small and distinct from calm storm blue states.
 - Preserve the violet-black ground and warm bone text; avoid pure white chrome.
 - No extra icons, lettering on the walls, glowing borders or decorative interface frames.
 - `palette.png` is a typeset contents page, each ink a chapter in its own colour.

@@ -1,18 +1,18 @@
-/* Pequod: violet-black ink, bone paper, storm mauve rules and lamp amber focus. */
+/* Pequod: violet-black ink, bone paper, storm blue rules and lamp amber focus. */
 @define-color background     #17121a;
 @define-color surface        #261e27;
 @define-color sunken         #120e14;
 @define-color void           #0d0a0f;
 @define-color foreground     #e2d2c4;
 @define-color foreground_hi  #f1e4d6;
-@define-color muted          #8a7470;
+@define-color muted          #99837f;
 @define-color selection      #4a3528;
 @define-color accent         #ebc38a;
 @define-color red            #d0607a;
 @define-color orange         #d98c58;
 @define-color green          #c4b688;
 @define-color yellow         #ebc38a;
-@define-color cyan           #b49aa8;
+@define-color cyan           #91a9b5;
 @define-color blue           #a88caf;
 @define-color magenta        #c27b9c;
 @define-color bright_red     #e47f95;

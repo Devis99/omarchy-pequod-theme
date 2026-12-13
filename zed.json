@@ -15,7 +15,7 @@
         "border.focused": "#ebc38a",
         "border.selected": "#ebc38a",
         "border.transparent": "#0d0a0f00",
-        "border.disabled": "#8a747066",
+        "border.disabled": "#99837f66",
         "element.background": "#261e27",
         "element.hover": "#4a352866",
         "element.active": "#ebc38a40",
@@ -28,14 +28,14 @@
         "ghost_element.selected": "#4a3528",
         "ghost_element.disabled": "#261e27",
         "text": "#e2d2c4",
-        "text.muted": "#8a7470",
-        "text.placeholder": "#8a7470",
-        "text.disabled": "#8a747080",
+        "text.muted": "#99837f",
+        "text.placeholder": "#99837f",
+        "text.disabled": "#99837f80",
         "text.accent": "#ebc38a",
         "icon": "#e2d2c4",
-        "icon.muted": "#8a7470",
-        "icon.disabled": "#8a747080",
-        "icon.placeholder": "#8a7470",
+        "icon.muted": "#99837f",
+        "icon.disabled": "#99837f80",
+        "icon.placeholder": "#99837f",
         "icon.accent": "#ebc38a",
         "status_bar.background": "#120e14",
         "title_bar.background": "#120e14",
@@ -48,9 +48,9 @@
         "panel.background": "#120e14",
         "panel.focused_border": "#ebc38a",
         "pane.focused_border": "#ebc38a",
-        "scrollbar.thumb.background": "#b49aa866",
-        "scrollbar.thumb.hover_background": "#b49aa8aa",
-        "scrollbar.thumb.border": "#b49aa833",
+        "scrollbar.thumb.background": "#91a9b566",
+        "scrollbar.thumb.hover_background": "#91a9b5aa",
+        "scrollbar.thumb.border": "#91a9b533",
         "scrollbar.track.background": "#0d0a0f00",
         "scrollbar.track.border": "#0d0a0f00",
         "editor.foreground": "#e2d2c4",
@@ -59,19 +59,19 @@
         "editor.subheader.background": "#261e27",
         "editor.active_line.background": "#261e27",
         "editor.highlighted_line.background": "#4a3528",
-        "editor.line_number": "#8a7470",
+        "editor.line_number": "#99837f",
         "editor.active_line_number": "#f1e4d6",
-        "editor.invisible": "#8a747066",
-        "editor.wrap_guide": "#8a747033",
-        "editor.active_wrap_guide": "#b49aa880",
-        "editor.document_highlight.read_background": "#b49aa828",
+        "editor.invisible": "#99837f66",
+        "editor.wrap_guide": "#99837f33",
+        "editor.active_wrap_guide": "#91a9b580",
+        "editor.document_highlight.read_background": "#91a9b528",
         "editor.document_highlight.write_background": "#ebc38a38",
         "terminal.background": "#17121a",
         "terminal.foreground": "#e2d2c4",
         "terminal.bright_foreground": "#f1e4d6",
-        "terminal.dim_foreground": "#8a7470",
+        "terminal.dim_foreground": "#99837f",
         "terminal.ansi.black": "#17121a",
-        "terminal.ansi.bright_black": "#8a7470",
+        "terminal.ansi.bright_black": "#99837f",
         "terminal.ansi.red": "#d0607a",
         "terminal.ansi.bright_red": "#e47f95",
         "terminal.ansi.green": "#c4b688",
@@ -82,7 +82,7 @@
         "terminal.ansi.bright_blue": "#c6aecb",
         "terminal.ansi.magenta": "#c27b9c",
         "terminal.ansi.bright_magenta": "#dc9cb8",
-        "terminal.ansi.cyan": "#b49aa8",
+        "terminal.ansi.cyan": "#91a9b5",
         "terminal.ansi.bright_cyan": "#cdb6c2",
         "terminal.ansi.white": "#e2d2c4",
         "terminal.ansi.bright_white": "#f1e4d6",
@@ -92,17 +92,17 @@
         "error": "#d0607a",
         "warning": "#f6dcae",
         "info": "#a88caf",
-        "hint": "#b49aa8",
+        "hint": "#91a9b5",
         "success": "#ddd1a6",
         "syntax": {
           "attribute": {
             "color": "#d0607a"
           },
           "boolean": {
-            "color": "#b49aa8"
+            "color": "#91a9b5"
           },
           "comment": {
-            "color": "#8a7470",
+            "color": "#99837f",
             "font_style": "italic"
           },
           "constant": {
@@ -122,7 +122,7 @@
             "font_weight": 700
           },
           "link_text": {
-            "color": "#b49aa8"
+            "color": "#91a9b5"
           },
           "link_uri": {
             "color": "#cdb6c2",
@@ -154,7 +154,7 @@
             "font_weight": 700
           },
           "punctuation": {
-            "color": "#8a7470"
+            "color": "#99837f"
           }
         }
       }

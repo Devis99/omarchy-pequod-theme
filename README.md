@@ -4,7 +4,7 @@
 
 <p align="center"><img src="preview.png" alt="Pequod desktop: btop, a palette terminal, cliamp and cava over the try-works wall, the smoke whale above the burning ship" width="100%"></p>
 
-The desktop reads as a hand-tinted engraving: dark ink surfaces and bone paper text, with lamp amber marking focus. Storm mauve holds the structure; dusk rose signals danger. The five storm landscapes hide the book's symbols in their shapes; three live walls show the try-works burning at night, St. Elmo's fire on the masts and the spirit-spout under the moon.
+The desktop reads as a hand-tinted engraving: dark ink surfaces and bone paper text, with lamp amber marking focus. Storm blue holds the structure; dusk rose signals danger. The five storm landscapes hide the book's symbols in their shapes; three live walls show the try-works burning at night, St. Elmo's fire on the masts and the spirit-spout under the moon.
 
 <p align="center"><img src="palette.png" alt="Pequod palette: a nineteenth-century contents page, each ink a chapter set in its own colour" width="100%"></p>
 
@@ -36,7 +36,7 @@ omarchy theme install https://github.com/Devis99/omarchy-pequod-theme
 | Orange | Reflected lamp glow | #d98c58 |
 | Yellow | Lamp light | #ebc38a |
 | Green | Dry parchment gold | #c4b688 |
-| Cyan | Storm mauve | #b49aa8 |
+| Cyan | Storm blue | #91a9b5 |
 | Blue | Dusk lavender | #a88caf |
 | Magenta | Rose ink tint | #c27b9c |
 | Brown | Dark lamp oil | #7a5a48 |
