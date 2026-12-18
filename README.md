@@ -63,8 +63,8 @@ omarchy theme install https://github.com/Devis99/omarchy-pequod-theme
 
 ## Credits
 
-Subject: Herman Melville, *Moby-Dick; or, The Whale* (1851), a public-domain book. The eight original pictures were generated with OpenAI image generation via Codex. The scenery-forming-a-symbol poster concept was inspired by Rezeren (@rezeren_arts); none of their posters was copied or used as a reference image. The walls were upscaled with Upscayl's Remacri model and then we engraved them ourselves at native 4K with the woodcut filter of [Chromoth](https://github.com/OldJobobo/chromoth), a free image tool made by OldJobobo, and coloured them with a hand-tint grade. The Discord override uses Midnight by Refact0r. Full wallpaper provenance is in [backgrounds/SOURCES.md](backgrounds/SOURCES.md).
+Subject: Herman Melville, *Moby-Dick; or, The Whale* (1851), a public-domain book. The eight original pictures were generated with OpenAI image generation via Codex. The scenery-forming-a-symbol poster concept was inspired by Rezeren (@rezeren_arts); none of their posters was copied or used as a reference image. The walls were upscaled with Upscayl's Remacri model and then we engraved them ourselves at native 4K with the woodcut filter of [Chromoth](https://github.com/OldJobobo/chromoth), a free image tool made by OldJobobo, and coloured them with a hand-tint grade. The Discord override uses Midnight by Refact0r. Full wallpaper provenance is in [SOURCES.md](SOURCES.md).
 
 ---
 
-<sub>Design notes: <a href="DESIGN.md">DESIGN.md</a> · Wallpaper sources: <a href="backgrounds/SOURCES.md">backgrounds/SOURCES.md</a> · MIT License</sub>
+<sub>Design notes: <a href="DESIGN.md">DESIGN.md</a> · Wallpaper sources: <a href="SOURCES.md">SOURCES.md</a> · MIT License</sub>

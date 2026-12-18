@@ -42,7 +42,7 @@ cliamp keeps storm blue playback and rose error/peak compatibility slots. cava r
 
 Five original 3840×2160 storm-sea pictures form the fluke, breach, ribs, maelstrom and harpoon through landscape shapes. Three more were designed for motion from the start: the try-works, where smoke from the ship's furnace forms the whale; the candles, St. Elmo's fire on the masts under a storm cloud shaped as the whale's head; and the spirit-spout, a lone jet in the moon path with the cloud bank forming the whale. Each is finished as a hand-tinted engraving, with violet ink, bone highlights and restrained amber light. Preserve the thin line work and the scale of the sea around the symbolic shape.
 
-The source record in [backgrounds/SOURCES.md](backgrounds/SOURCES.md) credits Melville's public-domain book, OpenAI image generation via Codex, Rezeren's scenery-symbol concept, Upscayl Remacri, Chromoth, OldJobobo's free image tool, which we used for the engraving, and the hand-tint colour grade. No third-party poster was copied or used as a reference image.
+The source record in [SOURCES.md](SOURCES.md) credits Melville's public-domain book, OpenAI image generation via Codex, Rezeren's scenery-symbol concept, Upscayl Remacri, Chromoth, OldJobobo's free image tool, which we used for the engraving, and the hand-tint colour grade. No third-party poster was copied or used as a reference image.
 
 ## Guardrails
 
